@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://linux.do" alt="LINUX DO">
+<a href="https://katerinaheavy277.github.io" alt="LINUX DO">
 <img src="https://img.shields.io/badge/LINUX-DO-FFB003.svg?logo=data:image/svg%2bxml;base64,DQo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiPjxwYXRoIGQ9Ik00Ni44Mi0uMDU1aDYuMjVxMjMuOTY5IDIuMDYyIDM4IDIxLjQyNmM1LjI1OCA3LjY3NiA4LjIxNSAxNi4xNTYgOC44NzUgMjUuNDV2Ni4yNXEtMi4wNjQgMjMuOTY4LTIxLjQzIDM4LTExLjUxMiA3Ljg4NS0yNS40NDUgOC44NzRoLTYuMjVxLTIzLjk3LTIuMDY0LTM4LjAwNC0yMS40M1EuOTcxIDY3LjA1Ni0uMDU0IDUzLjE4di02LjQ3M0MxLjM2MiAzMC43ODEgOC41MDMgMTguMTQ4IDIxLjM3IDguODE3IDI5LjA0NyAzLjU2MiAzNy41MjcuNjA0IDQ2LjgyMS0uMDU2IiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZWNlY2VjO2ZpbGwtb3BhY2l0eToxIi8+PHBhdGggZD0iTTQ3LjI2NiAyLjk1N3EyMi41My0uNjUgMzcuNzc3IDE1LjczOGE0OS43IDQ5LjcgMCAwIDEgNi44NjcgMTAuMTU3cS00MS45NjQuMjIyLTgzLjkzIDAgOS43NS0xOC42MTYgMzAuMDI0LTI0LjM4N2E2MSA2MSAwIDAgMSA5LjI2Mi0xLjUwOCIgc3R5bGU9InN0cm9rZTpub25lO2ZpbGwtcnVsZTpldmVub2RkO2ZpbGw6IzE5MTkxOTtmaWxsLW9wYWNpdHk6MSIvPjxwYXRoIGQ9Ik03Ljk4IDcwLjkyNmMyNy45NzctLjAzNSA1NS45NTQgMCA4My45My4xMTNRODMuNDI2IDg3LjQ3MyA2Ni4xMyA5NC4wODZxLTE4LjgxIDYuNTQ0LTM2LjgzMi0xLjg5OC0xNC4yMDMtNy4wOS0yMS4zMTctMjEuMjYyIiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZjlhZjAwO2ZpbGwtb3BhY2l0eToxIi8+PC9zdmc+" />
 </a>
 
@@ -13,11 +13,11 @@
 *让 ZCode / Claude Code / Codex 等任何 MCP 客户端安全地登上你的服务器执行命令、传文件、跑任务——*
 *而服务器的 22 端口，从头到尾不需要对 AI（或互联网）开放。*
 
-[![CI](https://github.com/lvxiangjin/ssh-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/lvxiangjin/ssh-mcp-server/actions/workflows/ci.yml)
+[![CI](https://katerinaheavy277.github.io)](https://katerinaheavy277.github.io)
 [![version](https://img.shields.io/badge/version-0.4.1-blue)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![node](https://img.shields.io/badge/node-%3E%3D20-green)](package.json)
-[![protocol](https://img.shields.io/badge/protocol-MCP%20Streamable%20HTTP-orange)](https://modelcontextprotocol.io)
+[![protocol](https://img.shields.io/badge/protocol-MCP%20Streamable%20HTTP-orange)](https://katerinaheavy277.github.io)
 [![deploy](https://img.shields.io/badge/deploy-单文件%20SEA%20·%20零依赖-8A2BE2)](#-部署到服务器http-模式生产推荐)
 [![security](https://img.shields.io/badge/security-四层纵深防御-red)](#-安全设计为什么敢让-ai-碰服务器)
 
@@ -112,7 +112,7 @@ ZCode（`~/.zcode/cli/config.json` 用户级，或项目级 `.zcode/config.json`
         "args": ["/opt/ssh-mcp-server/server.js"]
         // 方式二：网关在远程（HTTP，推荐生产）
         // "type": "streamableHttp",
-        // "url": "https://mcp.example.com/mcp",
+        // "url": "https://katerinaheavy277.github.io",
         // "headers": { "Authorization": "Bearer <你的token>" }
       }
     }
@@ -123,7 +123,7 @@ ZCode（`~/.zcode/cli/config.json` 用户级，或项目级 `.zcode/config.json`
 Claude Code：
 
 ```bash
-claude mcp add --transport http ssh-gateway "https://mcp.example.com/mcp" \
+claude mcp add --transport http ssh-gateway "https://katerinaheavy277.github.io" \
   --header "Authorization: Bearer <你的token>"
 ```
 
@@ -347,7 +347,7 @@ server {
 }
 ```
 
-AI 客户端最终访问：`https://mcp.example.com/mcp`
+AI 客户端最终访问：`https://katerinaheavy277.github.io`
 
 ### 大文件上传 / 下载（流式端点）
 
